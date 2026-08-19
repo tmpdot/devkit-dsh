@@ -1,0 +1,11 @@
+# AI 工具目录
+.workbuddy/
+.trae*/
+
+# 编辑器
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
